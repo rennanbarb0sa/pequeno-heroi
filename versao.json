@@ -1,14 +1,12 @@
 {
- "codigo": 5,
- "nome": "0.4",
- "arquivo": "O-Pequeno-Heroi-0.4.apk",
+ "codigo": 6,
+ "nome": "0.4.1",
+ "arquivo": "O-Pequeno-Heroi-0.4.1.apk",
  "tamanho": 2800975,
- "sha256": "4d6f57de56a12695c2761f4111f0d53e710e686671159f2fb09746149d77c517",
+ "sha256": "3e4bc1ea4775b09e2e317302b043c3f1ba543ea1b609b1fd1a8820285bc9b9fd",
  "novidades": [
-  "Mapa novo: Floresta Encantada",
-  "5 monstrinhos novos",
-  "Chefão: Árvore Zangada",
-  "Prêmio: Conjunto de Folha",
-  "Portal para ir e voltar do Campo"
+  "Correção: viagem para a Floresta travava",
+  "Barra mostra o carregamento",
+  "Floresta mais leve para a TV"
  ]
 }
