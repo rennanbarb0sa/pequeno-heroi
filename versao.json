@@ -1,12 +1,13 @@
 {
- "codigo": 6,
- "nome": "0.4.1",
- "arquivo": "O-Pequeno-Heroi-0.4.1.apk",
- "tamanho": 2800975,
- "sha256": "3e4bc1ea4775b09e2e317302b043c3f1ba543ea1b609b1fd1a8820285bc9b9fd",
+ "codigo": 12,
+ "nome": "0.7",
+ "arquivo": "O-Pequeno-Heroi-0.7.apk",
+ "tamanho": 5552893,
+ "sha256": "0189317f06765bbb815191c44cf49aa922c193569dfc5eef190e14222bcbc64c",
  "novidades": [
-  "Correção: viagem para a Floresta travava",
-  "Barra mostra o carregamento",
-  "Floresta mais leve para a TV"
+  "Ilha nova: Floresta Assombrada",
+  "5 classes de herói e 8 mapas",
+  "Zumbi, esqueleto e chefões novos",
+  "3 heróis salvos"
  ]
 }
