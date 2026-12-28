@@ -1,13 +1,14 @@
 {
- "codigo": 4,
- "nome": "0.3",
- "arquivo": "O-Pequeno-Heroi-0.3.apk",
- "tamanho": 2247823,
- "sha256": "f83ae95055619e2402aa695794841a5d38da78263c1283e5350ab04d1bf4cc4d",
+ "codigo": 5,
+ "nome": "0.4",
+ "arquivo": "O-Pequeno-Heroi-0.4.apk",
+ "tamanho": 2800975,
+ "sha256": "4d6f57de56a12695c2761f4111f0d53e710e686671159f2fb09746149d77c517",
  "novidades": [
-  "Herói, monstros e Golem com visual novo",
-  "3 golpes: Corte, Giro e Martelada",
-  "Dê um nome ao seu herói",
-  "Atualização pelo próprio jogo"
+  "Mapa novo: Floresta Encantada",
+  "5 monstrinhos novos",
+  "Chefão: Árvore Zangada",
+  "Prêmio: Conjunto de Folha",
+  "Portal para ir e voltar do Campo"
  ]
 }
