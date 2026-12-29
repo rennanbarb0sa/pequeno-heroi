@@ -1,13 +1,13 @@
 {
- "codigo": 13,
- "nome": "0.8",
- "arquivo": "O-Pequeno-Heroi-0.8.apk",
- "tamanho": 13741355,
- "sha256": "302bdc34cbefe62a15fb39d41aef5605c325f474cf760983fe678395aa317b16",
+ "codigo": 14,
+ "nome": "0.9",
+ "arquivo": "O-Pequeno-Heroi-0.9.apk",
+ "tamanho": 13749547,
+ "sha256": "ff0e11720f7250ca0e67fc614af17398dec26e340a287c6880d74359a83641fd",
  "novidades": [
-  "Música e sons em todos os mapas",
-  "Chefões com habilidades novas",
-  "Cercas e portões em cada mapa",
-  "Ataque automático e dificuldade na pausa"
+  "Lojinha na Vila: chapéus, roupas e brilhos",
+  "3 baús escondidos em cada mapa",
+  "Monstrinho dourado cheio de moedas",
+  "A voz foi retirada"
  ]
 }
