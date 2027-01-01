@@ -1,13 +1,12 @@
 {
- "codigo": 15,
- "nome": "1.0",
- "arquivo": "O-Pequeno-Heroi-1.0.apk",
- "tamanho": 13753643,
- "sha256": "7decf11707b8f56a80f2263d72858208bf7ac771829debaf982c1883ecab48b6",
+ "codigo": 16,
+ "nome": "1.1",
+ "arquivo": "O-Pequeno-Heroi-1.1.apk",
+ "tamanho": 14740842,
+ "sha256": "b13357d6f28fa66e164aaf7f4e5f1363ecb58c332e505150439fc2dfb6b70adc",
  "novidades": [
-  "Tela nova feita para o celular",
-  "Botões maiores e mais fáceis de tocar",
-  "O celular vibra na luta",
-  "Salva a cada monstrinho vencido"
+  "3 skins de samurai para o Espadachim",
+  "Fileira Skins na lojinha",
+  "Cogumelos não escondem mais o herói"
  ]
 }
