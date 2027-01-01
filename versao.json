@@ -1,13 +1,13 @@
 {
- "codigo": 17,
- "nome": "1.2",
- "arquivo": "O-Pequeno-Heroi-1.2.apk",
- "tamanho": 14749034,
- "sha256": "05b38d005e2e04efb3727947d2b188faadf9080b79ad90454106987d6703f527",
+ "codigo": 18,
+ "nome": "1.3",
+ "arquivo": "O-Pequeno-Heroi-1.3.apk",
+ "tamanho": 14478698,
+ "sha256": "515d57f4c4ba5a87e0e51f1f76efdc66a550435682a0eb416492ee75e580b3e8",
  "novidades": [
-  "Mapas muito mais bonitos no celular",
-  "Grama, folhas e água que se mexem",
-  "Sombras de verdade",
-  "Opção Visual na pausa: Bonito ou Leve"
+  "Golpe especial para cada herói",
+  "Câmera nova, vista do alto",
+  "Silhueta do herói atrás das casas",
+  "Opção Câmera na pausa para trocar a vista"
  ]
 }
