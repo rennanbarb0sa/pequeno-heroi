@@ -1,13 +1,13 @@
 {
- "codigo": 14,
- "nome": "0.9",
- "arquivo": "O-Pequeno-Heroi-0.9.apk",
- "tamanho": 13749547,
- "sha256": "ff0e11720f7250ca0e67fc614af17398dec26e340a287c6880d74359a83641fd",
+ "codigo": 15,
+ "nome": "1.0",
+ "arquivo": "O-Pequeno-Heroi-1.0.apk",
+ "tamanho": 13753643,
+ "sha256": "7decf11707b8f56a80f2263d72858208bf7ac771829debaf982c1883ecab48b6",
  "novidades": [
-  "Lojinha na Vila: chapéus, roupas e brilhos",
-  "3 baús escondidos em cada mapa",
-  "Monstrinho dourado cheio de moedas",
-  "A voz foi retirada"
+  "Tela nova feita para o celular",
+  "Botões maiores e mais fáceis de tocar",
+  "O celular vibra na luta",
+  "Salva a cada monstrinho vencido"
  ]
 }
