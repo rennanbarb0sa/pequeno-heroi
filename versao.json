@@ -1,14 +1,14 @@
 {
- "codigo": 19,
- "nome": "1.4",
- "arquivo": "O-Pequeno-Heroi-1.4.apk",
+ "codigo": 20,
+ "nome": "1.0 de 01/01/2027",
+ "arquivo": "O-Pequeno-Heroi-1.0-a20.apk",
  "tamanho": 19213735,
- "sha256": "366733637b763ac4e6016a09ffce57c8f130cf749022d03134f6c050120c775e",
+ "sha256": "49f8c545a7883d130ca25102af367c47d4820a7c5a060b104182ac8841b8b80a",
  "novidades": [
-  "Floresta Encantada refeita, com mapa e portal novos",
-  "6 monstros novos e 2 chefões: Sentinela e Esmeralda",
-  "O herói anda enquanto bate",
-  "Câmera mais alta, com zoom",
-  "No controle, o analógico direito gira a câmera"
+  "Painéis menores e progresso em porcentagem",
+  "Arraste o dedo para girar a câmera",
+  "Energia amarela para quem usa arma",
+  "Menu novo: toque na foto do herói",
+  "Skins de graça na lojinha"
  ]
 }
