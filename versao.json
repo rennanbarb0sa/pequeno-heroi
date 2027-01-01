@@ -1,12 +1,13 @@
 {
- "codigo": 16,
- "nome": "1.1",
- "arquivo": "O-Pequeno-Heroi-1.1.apk",
- "tamanho": 14740842,
- "sha256": "b13357d6f28fa66e164aaf7f4e5f1363ecb58c332e505150439fc2dfb6b70adc",
+ "codigo": 17,
+ "nome": "1.2",
+ "arquivo": "O-Pequeno-Heroi-1.2.apk",
+ "tamanho": 14749034,
+ "sha256": "05b38d005e2e04efb3727947d2b188faadf9080b79ad90454106987d6703f527",
  "novidades": [
-  "3 skins de samurai para o Espadachim",
-  "Fileira Skins na lojinha",
-  "Cogumelos não escondem mais o herói"
+  "Mapas muito mais bonitos no celular",
+  "Grama, folhas e água que se mexem",
+  "Sombras de verdade",
+  "Opção Visual na pausa: Bonito ou Leve"
  ]
 }
